@@ -13,8 +13,8 @@ _Controles de usuario para Windows Forms en Visual Studio_
   - [Switch](Switch)
   - [Led](Led)
 - Instalación/Desinstalación
-- [Licencia](https://github.com/cxrc/VSIXControls/wiki#Licencia
-- Autor
+- [Licencia](https://github.com/cxrc/VSIXControls/wiki#licencia-)
+- [Autor](https://github.com/cxrc/VSIXControls/wiki#autor-%EF%B8%8F)
 
 ## Descripción 👀
 
