@@ -17,3 +17,9 @@ El proyecto es de código abierto y se distribuye como software libre, por lo qu
 En la versión actual se han implementado dos controles:
 > - **[Switch](Switch)** : Un control con la apariencia de un interruptor con dos estados (Encendido y apagado) 
 > - **[LED](Led)**    : Un indicador simulando un piloto led tambien con dos estados (Encendido y apagado)
+
+## Licencia 📄
+
+Este proyecto es software libre. Está permitido usarlo, copiarlo, modificarlo, etc. - mira el archivo [LICENSE.md](LICENSE) para detalles
+
+---
