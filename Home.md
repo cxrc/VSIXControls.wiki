@@ -5,8 +5,16 @@ Welcome to the VSIXControls wiki!
 _Controles de usuario para Windows Forms en Visual Studio_
 
 ![preview](https://github.com/cxrc/VSIXControls/blob/master/Switch200x200.png)
-
 ----
+### Contenido
+
+- [Descripción](Descripción)
+- Controles
+  - Switch
+  - Led
+- Instalación/Desinstalación
+- Licencia
+- Autor
 
 ## Descripción 👀
 
@@ -21,5 +29,9 @@ En la versión actual se han implementado dos controles:
 ## Licencia 📄
 
 Este proyecto es software libre. Está permitido usarlo, copiarlo, modificarlo, etc. - mira el archivo [LICENSE.md](LICENSE) para detalles
+
+## Autor ✒️
+
+* **Rafael Carballo Vázquez** - [cxrc](https://github.com/cxrc)
 
 ---
